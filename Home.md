@@ -14,6 +14,9 @@ Här har jag försökt skapa en webapplikation för att hålla koll på poängen
 Jag har själv haft problem att veta hur de tävlande ligger till och hur många poäng som skiljer de tävlande åt.
 Många gånger dröjer det ett bra tag innan resultat kommer upp på Webben eller fysiska resultatlistor.
 
+### Användarmanual
+
+
 ### Grenar
 jag har försökt att skapa tabeller för alla de olika varianter av mångkamp som existerar idag.
 Jag har valt att ta med de som bygger på den internationella mångkampstabellen, vilket innebär från 14 års ålder och äldre:
