@@ -25,8 +25,12 @@ Jag har valt att ta med de som bygger på den internationella mångkampstabellen
 * P17 7-kamp inomhus
 * P15 8-kamp
 * P15 7-kamp inomhus
-
-
+***
+* Kvinnor Castorama
+* Kvinnor 7-kamp
+* Kvinnor 5-kamp inomhus
+* F17 5-kamp inomhus
+* F15 6-kamp
 
 ### Teknik
 All data som sparas i webapplikationen ligger i en lokal databas i browsern i något som heter 'indexedDB'.
