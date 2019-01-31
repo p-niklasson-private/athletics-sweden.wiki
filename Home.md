@@ -8,3 +8,5 @@ På sidan [https://friidrott.niklassons.net](https://friidrott.niklassons.net) f
 * [Hämta tävlingsresultat](https://friidrott-dev.niklassons.net/index.html)
 * [SprintKalkylator](https://friidrott-dev.niklassons.net/sprint_calc.html)
 
+## Mångkamp
+
