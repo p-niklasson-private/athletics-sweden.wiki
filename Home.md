@@ -4,7 +4,7 @@ Som en liten hobby har jag samlat ihop/implementerat lite webapplikationer för 
 
 På sidan [https://friidrott.niklassons.net](https://friidrott.niklassons.net) finns för närvarande 3 olika appikationer:
 
-* [https://friidrott-dev.niklassons.net/multi/](Mångkamp)
-* [https://friidrott-dev.niklassons.net/index.html](Hämta tävlingsresultat)¨
-* [https://friidrott-dev.niklassons.net/sprint_calc.html](SprintKalkylator)
+* [Mångkamp](https://friidrott-dev.niklassons.net/multi/)
+* [Hämta tävlingsresultat](https://friidrott-dev.niklassons.net/index.html)
+* [SprintKalkylator](https://friidrott-dev.niklassons.net/sprint_calc.html)
 
