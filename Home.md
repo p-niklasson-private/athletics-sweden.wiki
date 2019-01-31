@@ -15,7 +15,7 @@ Jag har själv haft problem att veta hur de tävlande ligger till och hur många
 Många gånger dröjer det ett bra tag innan resultat kommer upp på Webben eller fysiska resultatlistor.
 
 ### Användarmanual
-
+![Hanviken](https://github.com/p-niklasson-private/athletics-sweden/blob/master/images/hanviken-rund.jpg)
 
 ### Grenar
 jag har försökt att skapa tabeller för alla de olika varianter av mångkamp som existerar idag.
